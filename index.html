@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .Outer_box{
+      width: 400px;
+      height: 300px;
+      border: 3px solid #333;
+      display: flex;          /* Arrange inner boxes side by side */
+      justify-content: space-around;
+      align-items: center;
+      margin: 50px auto;
+      border-radius: 20px;
+      background-color: #aac3d3;
+
+    }
+    h2{
+      color: rgb(60, 3, 3);
+    }
+    button{
+      background-color: rgb(60, 3, 3) ;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="Outer_box">
+  <div class="container">
+        <h2><i>BMI Calculator</i></h2>
+
+        <p>Height (in cm)</p>
+        <input type="text" id="height" />
+
+        <p>Weight (in kg)</p>
+
+        <input type="text" id="weight" />
+
+        <div id="result"></div>
+        <br>
+        <button type="button" class="btn btn-primary">Calculate</button>
+    </div>
+</div>
+<script src="first.js"></script>
+</body>
+</html>
